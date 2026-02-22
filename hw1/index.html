@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSCE 679 – Assignment 1: Hong Kong Monthly Temperature Matrix</title>
+
+  <!-- D3.js v7 from CDN — the core library for our visualization -->
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+
+  <!-- Our custom styles for tooltip, layout, etc. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hong Kong Monthly Temperature Matrix (Last 10 Years)</h1>
+
+  <!-- This paragraph tells users they can click to toggle.
+       The <span> inside will dynamically show "Maximum" or "Minimum". -->
+  <p class="info">
+    Showing: <span id="mode-label">Maximum</span> Temperature
+    &nbsp;—&nbsp; <em>Click any cell to switch</em>
+  </p>
+
+  <!-- The SVG visualization will be appended here by D3 -->
+  <div id="chart"></div>
+
+  <!-- Tooltip div — hidden by default, shown on hover -->
+  <div id="tooltip"></div>
+
+  <!-- Our main visualization script -->
+  <script src="main.js"></script>
+</body>
+</html>
